@@ -40,7 +40,7 @@ This project demonstrates practical accounting workflows through a structured wo
 
    Reviewing vendor records and invoice amounts.
 
-   Tools and Skills
+   #Tools and Skills:
 
    Microsoft Excel
 
